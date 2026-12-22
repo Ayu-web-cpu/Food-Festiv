@@ -333,6 +333,5 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Built with ☕ and 🍕 by **[imrajeevnayan](https://github.com/imrajeevnayan)**
 
 </div>
